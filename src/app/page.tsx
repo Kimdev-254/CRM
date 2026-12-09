@@ -227,7 +227,7 @@ export default function CommandDashboardPage() {
             {formatKES(financialStats.totalTrustHeld)}
           </p>
           <p className="text-xs text-forest/80 mt-1">
-            Segregated LSK Client Trust balance
+            Segregated LSK Client Trust Trust balance
           </p>
         </div>
       </div>
